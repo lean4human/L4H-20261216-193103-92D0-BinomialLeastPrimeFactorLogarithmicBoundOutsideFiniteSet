@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-193103-92D0-BinomialLeastPrimeFactorLogarithmicBoundOutsideFiniteSet",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0303de705ed1debaa7e6442fcd7a6899afcc1648cde4bb433de891953a923e4e",
+      "source": {
+        "revision": "a9af91973f2da8a4c7de9261e5ef3675de28b30e",
+        "path": "README.md",
+        "sha256": "f1900a7af8741b00996af43582720d3c59c2a07692bbee5288a63805c68e7488",
+        "authors": [
+          "Paul Erdős",
+          "C. B. Lacampagne",
+          "J. L. Selfridge"
+        ],
+        "locator": "Section 2, printed page 522 (PDF page 16), opening paragraph, the logarithmic bound after “or perhaps even”.",
+        "prior_credit": "The conjecture is due to Paul Erdős, C. B. Lacampagne, and J. L. Selfridge."
+      },
+      "reading": {
+        "en": {
+          "statement": "The conjecture asserts that there is an absolute constant $C>0$ such that $p\\!\\left(\\binom{N}{k}\\right)\\le \\max(N/k,C\\log k)$ for all but finitely many admissible pairs $(N,k)$.",
+          "title": "A uniform logarithmic bound for the least prime factor of binomial coefficients",
+          "value": "The same constant controls all pairs outside a finite exceptional set, quantifying the proposed logarithmic dependence on the lower index."
+        },
+        "zh": {
+          "statement": "猜想断言，存在绝对常数 $C>0$，使得除有限多组符合假设的 $(N,k)$ 外，均有 $p\\!\\left(\\binom{N}{k}\\right)\\le \\max(N/k,C\\log k)$。",
+          "title": "二项式系数最小素因子的一致对数上界",
+          "value": "该命题用一个对所有参数统一的常数，刻画下标对上界的对数贡献。"
+        }
+      }
+    }
+  }
 }
